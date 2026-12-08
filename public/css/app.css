@@ -1,0 +1,147 @@
+:root {
+  --navy: #101a2c;
+  --navy2: #182943;
+  --gold: #ffc107;
+  --bg: #f5f7fb;
+}
+
+body {
+  background: var(--bg);
+  color: #202938;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.nav-rental {
+  background: var(--navy);
+}
+
+.hero-rental {
+  background: linear-gradient(120deg, #111c30, #263e60);
+  min-height: 330px;
+  box-shadow: 0 15px 35px #15233a22;
+}
+
+.hero-icon {
+  font-size: 10rem;
+  filter: drop-shadow(0 12px 10px #0005);
+}
+
+.product-card {
+  border: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #17253a10;
+  transition: 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px #17253a20;
+}
+
+.product-img {
+  height: 220px;
+  object-fit: contain;
+  background: #fff;
+  padding: 14px;
+}
+
+.price {
+  color: #b77900;
+}
+
+.footer-rental {
+  background: var(--navy);
+}
+
+.auth-wrap {
+  max-width: 480px;
+  margin: 2rem auto;
+}
+
+.auth-card {
+  border: 0;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px #18294318;
+}
+
+.admin-body {
+  background: #f4f6fa;
+}
+
+.admin-sidebar {
+  background: var(--navy2);
+  min-height: calc(100vh - 56px);
+}
+
+.admin-sidebar a {
+  display: block;
+  color: #dce5f2;
+  text-decoration: none;
+  padding: 11px 12px;
+  border-radius: 8px;
+  margin: 3px 0;
+}
+
+.admin-sidebar a:hover {
+  background: #ffffff18;
+  color: #fff;
+}
+
+.stat-card {
+  border: 0;
+  border-radius: 13px;
+  box-shadow: 0 4px 15px #17253a0c;
+}
+
+.thumb {
+  width: 64px;
+  height: 54px;
+  object-fit: cover;
+  border-radius: 7px;
+  background: #eee;
+}
+
+.detail-img {
+  max-height: 460px;
+  object-fit: contain;
+  background: white;
+  padding: 20px;
+}
+
+.card {
+  border: 0;
+  box-shadow: 0 4px 18px #17253a0a;
+  border-radius: 13px;
+}
+
+.table thead th {
+  font-size: 0.85rem;
+  color: #536174;
+  background: #f8f9fb;
+  white-space: nowrap;
+}
+
+.btn {
+  border-radius: 8px;
+}
+
+.form-control,
+.form-select {
+  border-radius: 8px;
+  padding: 0.65rem 0.8rem;
+}
+
+@media (max-width: 767px) {
+  .admin-sidebar {
+    min-height: auto;
+  }
+
+  .admin-sidebar a {
+    display: inline-block;
+  }
+
+  .hero-rental {
+    padding: 2rem !important;
+  }
+}
